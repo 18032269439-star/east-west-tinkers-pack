@@ -1,0 +1,311 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter1"
+	group: ""
+	id: "6859A502697415A7"
+	images: [{
+		alpha: 170
+		height: 10.0d
+		image: "kubejs:textures/gui/quest_background.png"
+		order: -1
+		rotation: 0.0d
+		width: 16.0d
+		x: 5.0d
+		y: -1.25d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2D934C7F2191F473"]
+			description: ["制作部件加工台与工匠台，匠魂铸器的起点。"]
+			id: "711D4B4CE8F949F5"
+			rewards: [{
+				count: 6
+				id: "202AABB6D805D985"
+				item: { Count: 6, id: "tconstruct:pattern" }
+				type: "item"
+			}]
+			subtitle: "部件加工台与工匠台"
+			tasks: [
+				{
+					id: "2D0495168CC79027"
+					item: "tconstruct:part_builder"
+					type: "item"
+				}
+				{
+					id: "1B8B930DE13C5A42"
+					item: "tconstruct:tinker_station"
+					type: "item"
+				}
+			]
+			title: "匠魂工坊"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["711D4B4CE8F949F5"]
+			description: ["搭建匠魂冶炼炉核心与浇筑台。冶炼炉是打通东西方的炼器中枢。"]
+			id: "0C2BA03231B2E742"
+			rewards: [{
+				count: 16
+				id: "44DBD34C92D4B5B4"
+				item: { Count: 16, id: "tconstruct:seared_bricks" }
+				type: "item"
+			}]
+			subtitle: "熔合东西方的炼器中枢"
+			tasks: [
+				{
+					id: "155CD09B935D0FF1"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+				{
+					id: "66675A5599B122E0"
+					item: "tconstruct:seared_table"
+					type: "item"
+				}
+			]
+			title: "冶炼炉"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["制作 Tinkers' Spellbooks 的 5 种部件金铸模：杖首核心、导魔杖杆、魔导书皮、铭咒书页、奥术束件。"]
+			id: "66B4C3FB38C7A8F0"
+			rewards: [{
+				count: 8
+				id: "7017B88E15AA81E1"
+				item: { Count: 8, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			subtitle: "杖首·杖杆·书皮·书页·束件"
+			tasks: [
+				{
+					id: "0A7816ECD1F2C5C9"
+					item: "tinkers_spellbooks:staff_head_cast"
+					type: "item"
+				}
+				{
+					id: "56795395A5F1A8C7"
+					item: "tinkers_spellbooks:staff_handle_cast"
+					type: "item"
+				}
+				{
+					id: "7215F92527CD9A4C"
+					item: "tinkers_spellbooks:book_cover_cast"
+					type: "item"
+				}
+				{
+					id: "6C4C62C51D0C9966"
+					item: "tinkers_spellbooks:spell_pages_cast"
+					type: "item"
+				}
+				{
+					id: "77E399455F821703"
+					item: "tinkers_spellbooks:arcane_binding_cast"
+					type: "item"
+				}
+			]
+			title: "五种部件铸模"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66B4C3FB38C7A8F0"]
+			description: ["在工匠台组装第一把导魔长杖。右键施放已选法术，可在奥术铁砧灌注法术。"]
+			id: "1CF2048361A735EC"
+			rewards: [{
+				count: 6
+				id: "0561B4482FC5879C"
+				item: { Count: 6, id: "irons_spellbooks:arcane_essence" }
+				type: "item"
+			}]
+			subtitle: "模块化施法武器"
+			tasks: [{
+				id: "7C76A51B296CC442"
+				item: {
+					Count: 1
+					id: "tinkers_spellbooks:arcane_staff"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+					}
+				}
+				type: "item"
+			}]
+			title: "第一把导魔长杖"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66B4C3FB38C7A8F0"]
+			description: ["组装第一本魔导典籍，并装备到 Curios 法典槽位。在抄写台或奥术铁砧抄写法术。"]
+			id: "7E017EA746141ABF"
+			rewards: [{
+				id: "1BB3E836B7E5BB1D"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "装备至 Curios 法典槽"
+			tasks: [{
+				id: "0256A6D022601291"
+				item: "tinkers_spellbooks:modular_spellbook"
+				type: "item"
+			}]
+			title: "第一本魔导典籍"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1CF2048361A735EC"]
+			description: ["制作抄写台与奥术铁砧，开始把法术抄进长杖与典籍。"]
+			id: "3F1881E536B3AFBF"
+			rewards: [{
+				count: 2
+				id: "02175DBB643A58B0"
+				item: { Count: 2, id: "irons_spellbooks:common_ink" }
+				type: "item"
+			}]
+			subtitle: "双脉启蒙"
+			tasks: [
+				{
+					id: "4288C04AB3E7D7A5"
+					item: "irons_spellbooks:inscription_table"
+					type: "item"
+				}
+				{
+					id: "1E5B204C387455CD"
+					item: "irons_spellbooks:arcane_anvil"
+					type: "item"
+				}
+			]
+			title: "抄写台与奥术铁砧"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F1881E536B3AFBF"]
+			description: ["收集任意 1 张法术卷轴（探索法师塔、遗迹宝箱，或击败西方施法者掉落）。"]
+			id: "0CBB35ECA827B46D"
+			rewards: [{
+				id: "16070FB7CFC38771"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Iron's Spells"
+			tasks: [{
+				id: "45E39706DB6CE543"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "西方魔法卷轴"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F1881E536B3AFBF"]
+			description: ["收集 1 张东方灵符——道士/阴阳师掉落，或自行合成。东方道术卷轴与西方共用同一物品、仅法术数据不同，任务以灵符作为东方一脉的凭据；东方卷轴本身请去道士小屋、阴阳师神社探索获取。"]
+			id: "66109747FA1086DD"
+			rewards: [{
+				id: "3B4425C6FA0B549C"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Magic From The East"
+			tasks: [{
+				id: "27963597E63BDEEE"
+				item: "iss_magicfromtheeast:spirit_rune"
+				type: "item"
+			}]
+			title: "东方灵符"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1CF2048361A735EC"]
+			description: ["击杀钢铁铸造者（Ferrous Wroughtnaut）。记住节奏：翻滚躲技能，间隙施法输出。"]
+			id: "319F72667E6EF78F"
+			rewards: [
+				{
+					count: 2
+					id: "0E6A13669AA95699"
+					item: { Count: 2, id: "irons_spellbooks:uncommon_ink" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C89FE9F2E56DA43"
+					item: { Count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Mowzie's Mobs"
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "56DBD21E9B037B7F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "初试锋芒：钢铁铸造者"
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			description: ["击杀霜巨人（Frostmaw）。"]
+			id: "714D474DDB91D49B"
+			rewards: [
+				{
+					id: "07181B6D119CAF11"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					id: "0587CD0ECA827E5C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			subtitle: "Mowzie's Mobs"
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "058536DCE3C68AF1"
+				type: "kill"
+				value: 1L
+			}]
+			title: "初试锋芒：霜巨人"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["714D474DDB91D49B"]
+			description: ["（挑战）击杀太阳酋长 Umvuthi。打不过可以先推进第二章再回来。"]
+			id: "5DA086550C1EE5B0"
+			optional: true
+			rewards: [
+				{
+					id: "0A2AD89A2898AB2F"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "6640A092F490E377"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			subtitle: "可选挑战"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "31CF1CE8A85AE848"
+				type: "kill"
+				value: 1L
+			}]
+			title: "挑战：太阳酋长"
+			x: 10.0d
+			y: -4.0d
+		}
+	]
+	title: "第一章：凡铁与开脉"
+}

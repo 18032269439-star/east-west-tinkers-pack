@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:focus_metal",
+    "kubejs:focus_wood",
+    "kubejs:focus_water",
+    "kubejs:focus_fire",
+    "kubejs:focus_earth",
+    "kubejs:focus_chaos"
+  ]
+}

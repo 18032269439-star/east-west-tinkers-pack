@@ -1,0 +1,151 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "prologue"
+	group: ""
+	id: "485C4DB344E1D37D"
+	images: [{
+		alpha: 170
+		height: 7.5d
+		image: "kubejs:textures/gui/quest_background.png"
+		order: -1
+		rotation: 0.0d
+		width: 12.0d
+		x: 2.0d
+		y: 0.75d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"先在按键设置里确认：Combat Roll 翻滚键与 Iron's Spells 施法轮盘键彼此独立、互不冲突。"
+				"确认无误后勾选完成，领取干粮与火把，出发探索。"
+			]
+			id: "2D934C7F2191F473"
+			rewards: [
+				{
+					count: 8
+					id: "4E5EC12E149FF9AE"
+					item: { Count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					count: 16
+					id: "487655F9767AF222"
+					item: { Count: 16, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "探索准备"
+			tasks: [{
+				id: "4B97F456FB12A455"
+				title: "确认翻滚与施法轮盘键位已分开"
+				type: "checkmark"
+			}]
+			title: "欢迎来到双脉世界"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D934C7F2191F473"]
+			description: ["合成一个探索者指南针，用它定位遗迹、法师塔与 Boss 场地。"]
+			id: "694AF9846F98DCE5"
+			rewards: [{
+				id: "0E0F8D097A64461E"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "定位遗迹与 Boss 场地"
+			tasks: [{
+				id: "1BA8246304566670"
+				item: "explorerscompass:explorerscompass"
+				type: "item"
+			}]
+			title: "探索者指南针"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2D934C7F2191F473"]
+			description: ["合成一个自然指南针，东西方材料散布在不同群系，靠它找路。"]
+			id: "4F42710503CBCE9D"
+			rewards: [{
+				id: "09E13A4E9BAB84C3"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "定位群系找材料"
+			tasks: [{
+				id: "09DA611272E592AF"
+				item: "naturescompass:naturescompass"
+				type: "item"
+			}]
+			title: "自然指南针"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D934C7F2191F473"]
+			description: ["合成一块传送石碑（或解锁野外第一个石碑），把冶炼基地与各大 Boss 祭坛串起来。"]
+			id: "0E4146668418B04F"
+			rewards: [{
+				count: 2
+				id: "61761963DB03756A"
+				item: { Count: 2, id: "waystones:warp_scroll" }
+				type: "item"
+			}]
+			subtitle: "串联基地与祭坛"
+			tasks: [{
+				id: "659F68FEB94361E6"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "传送石碑"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2D934C7F2191F473"]
+			description: ["合成一个基础精妙背包，探索途中收纳卷轴、战利品与修理材料。"]
+			id: "0CF0FF6F57F30C29"
+			rewards: [{
+				count: 8
+				id: "735ADA576F89EDC9"
+				item: { Count: 8, id: "minecraft:leather" }
+				type: "item"
+			}]
+			subtitle: "收纳卷轴与战利品"
+			tasks: [{
+				id: "7483864CB6926461"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "精妙背包"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0CF0FF6F57F30C29"]
+			description: ["（可选）搭建 Tom's Simple Storage 基础终端，箱子联网、保持纯魔幻氛围。"]
+			id: "192766F518D4FA36"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "66BC8F9E46DFD6C1"
+				item: { Count: 2, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			subtitle: "可选：基地后勤"
+			tasks: [{
+				id: "5A757096044D958B"
+				item: "toms_storage:ts.storage_terminal"
+				type: "item"
+			}]
+			title: "汤姆的存储终端"
+			x: 4.0d
+			y: 3.0d
+		}
+	]
+	title: "序章：行囊与星盘"
+}

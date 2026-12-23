@@ -1,0 +1,7 @@
+{
+  "parent": "bettercombat:staff",
+  "attributes": {
+    "two_handed": false,
+    "attack_range": 2.75
+  }
+}

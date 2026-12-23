@@ -1,0 +1,230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter2"
+	group: ""
+	id: "5C385F6D7B3AC0FA"
+	images: [{
+		alpha: 170
+		height: 10.0d
+		image: "kubejs:textures/gui/quest_background.png"
+		order: -1
+		rotation: 0.0d
+		width: 16.0d
+		x: 5.0d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["66109747FA1086DD"]
+			description: ["收集精炼玉锭（玉石碎片 + 绿宝石 + 余烬精华合成；余烬精华由古代骑士掉落）。"]
+			id: "31D1E369D1DCC614"
+			rewards: [{
+				id: "535DFB3143D49FEE"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "东西互锁 · 东"
+			tasks: [{
+				id: "31E2ADA14A66381B"
+				item: "iss_magicfromtheeast:refined_jade_ingot"
+				type: "item"
+			}]
+			title: "东方素材：精炼玉锭"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: ["收集灵魂结晶（把回响碎片泡进装满灵魂液体的炼金坩埚）。"]
+			id: "51ED03381A5F7D05"
+			rewards: [{
+				count: 2
+				id: "55BF0EA0792C37E9"
+				item: { Count: 2, id: "irons_spellbooks:rare_ink" }
+				type: "item"
+			}]
+			subtitle: "东西互锁 · 东"
+			tasks: [{
+				id: "49BEB5EDA0706308"
+				item: "iss_magicfromtheeast:crystallized_soul"
+				type: "item"
+			}]
+			title: "东方素材：灵魂结晶"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0CBB35ECA827B46D"]
+			description: ["锻造奥术锭。本整合包已改配方：西方奥术精华与东方精炼玉锭缺一不可。"]
+			id: "58D04B862BE9F2CC"
+			rewards: [{
+				id: "547B9AB940FB588A"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "奥术精华 + 精炼玉锭 + 金锭"
+			tasks: [{
+				id: "0BF0CAF3D8BAF001"
+				item: "irons_spellbooks:arcane_ingot"
+				type: "item"
+			}]
+			title: "互锁锻造：奥术锭"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"51ED03381A5F7D05"
+				"58D04B862BE9F2CC"
+			]
+			description: ["锻造秘银锭：奥术锭、灵魂结晶与下界合金锭在工作台融合（互锁配方）。"]
+			id: "4E4AAA012503BA68"
+			rewards: [{
+				id: "21ED54338026DF0A"
+				item: "irons_spellbooks:epic_ink"
+				type: "item"
+			}]
+			subtitle: "奥术锭 + 灵魂结晶 + 下界合金锭"
+			tasks: [{
+				id: "2E87E1F2DB2EF60E"
+				item: "irons_spellbooks:mithril_ingot"
+				type: "item"
+			}]
+			title: "高阶互锁：秘银锭"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["用进阶材料（奥术锭/秘银等）重铸导魔长杖或魔导典籍的部件，并至少添加 1 项施法升级强化。完成后勾选。"]
+			id: "2CF32DD3AD0B1A95"
+			rewards: [{
+				id: "75D93C3B430283B8"
+				type: "xp"
+				xp: 400
+			}]
+			subtitle: "进阶材料 + 施法升级"
+			tasks: [{
+				id: "0D4E621AD32939B0"
+				title: "已用进阶材料重铸长杖/典籍并添加至少 1 项施法升级"
+				type: "checkmark"
+			}]
+			title: "重铸双脉法器"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58D04B862BE9F2CC"]
+			description: ["击杀西方阵营 Boss 骸骨君王（Dead King），镇守地下墓穴。"]
+			id: "13D8C8BA43A9E5A8"
+			rewards: [
+				{
+					count: 4
+					id: "39B1E9FFBDF927B9"
+					item: { Count: 4, id: "irons_spellbooks:arcane_ingot" }
+					type: "item"
+				}
+				{
+					id: "6C1BE9145AF83FC1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Dead King"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				id: "65E79F878AB95134"
+				type: "kill"
+				value: 1L
+			}]
+			title: "西方护法：骸骨君王"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["58D04B862BE9F2CC"]
+			description: ["击杀东方阵营守卫道士（镇守道士小屋）。注：原企划的玉石守卫 Jade Sentinel 已被东方秘术现行版移除，改以道士为东方护法。"]
+			id: "0AF059517FBEC7B4"
+			rewards: [
+				{
+					count: 4
+					id: "5BAF00B10600CAC5"
+					item: { Count: 4, id: "iss_magicfromtheeast:refined_jade_ingot" }
+					type: "item"
+				}
+				{
+					id: "4EAE599265C94703"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "道士小屋守卫"
+			tasks: [{
+				entity: "iss_magicfromtheeast:taoist"
+				id: "3B6B99CC05393897"
+				type: "kill"
+				value: 1L
+			}]
+			title: "东方护法：道士"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["击杀灾变 Boss 下界合金巨兽（Netherite Monstrosity）。"]
+			id: "3B967D03F4ABD7F1"
+			rewards: [
+				{
+					count: 2
+					id: "37EE90DF90503C50"
+					item: { Count: 2, id: "irons_spellbooks:epic_ink" }
+					type: "item"
+				}
+				{
+					count: 4
+					id: "48475711C5CC19BC"
+					item: { Count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "L_Ender's Cataclysm"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "1087309071519B4E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "灾变前哨：下界合金巨兽"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3B967D03F4ABD7F1"]
+			description: ["击杀灾变 Boss 末影守卫（Ender Guardian）。"]
+			id: "51FE6D630A5E64AA"
+			rewards: [
+				{
+					id: "0EFB1984F8B40FE5"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "2A30872745F0AE07"
+					type: "xp"
+					xp: 800
+				}
+			]
+			subtitle: "L_Ender's Cataclysm"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "040B69551D376E73"
+				type: "kill"
+				value: 1L
+			}]
+			title: "灾变前哨：末影守卫"
+			x: 10.0d
+			y: -2.0d
+		}
+	]
+	title: "第二章：双脉铸魂"
+}

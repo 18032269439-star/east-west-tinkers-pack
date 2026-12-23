@@ -1,0 +1,678 @@
+{
+ "1dc0744d17f0861fe6b067798d39abce9d8e0e86": {
+  "id": "tvTkfSbc",
+  "hashes": {
+   "sha1": "1dc0744d17f0861fe6b067798d39abce9d8e0e86",
+   "sha512": "d0b7a9dac9e0d34cdec49afd9a3c9f5382dcfac69b18a7c7a600d4537cf2653368a00333389c8e7c9fdacf952e0e4f921464309e257a3dd992f1ba26f4ce6836"
+  },
+  "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar",
+  "filename": "ApothicAttributes-1.20.1-1.3.7.jar",
+  "primary": true,
+  "size": 227511,
+  "file_type": null
+ },
+ "81919356f84eab14258db98924b66c3c38e372b1": {
+  "id": "ARbRIxPg",
+  "hashes": {
+   "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9",
+   "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
+  },
+  "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+  "filename": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "primary": true,
+  "size": 47428,
+  "file_type": null
+ },
+ "a52918a500ff421180a1cbd1a0cabee712134ec4": {
+  "id": "8klw0xxP",
+  "hashes": {
+   "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+   "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7"
+  },
+  "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+  "filename": "architectury-9.2.14-forge.jar",
+  "primary": true,
+  "size": 580602,
+  "file_type": null
+ },
+ "dae7e647fc54609e66e4f910931be65776352b72": {
+  "id": "6xq1cB3N",
+  "hashes": {
+   "sha512": "bdabc656c7f60d6476a7d8c3d1f7a3d174854c9c4a466a9ff9b220737b717bc8069229471f7cf7eac574ba15e1263b76da8fef2ed1a5273d53e1c9cbf041ad9b",
+   "sha1": "dae7e647fc54609e66e4f910931be65776352b72"
+  },
+  "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+  "filename": "balm-forge-1.20.1-7.3.44.jar",
+  "primary": true,
+  "size": 561741,
+  "file_type": null
+ },
+ "ea7e7247132cb3acacadd96b2b6b635c4cc63a74": {
+  "id": "RDLBTG2K",
+  "hashes": {
+   "sha512": "0778902ce693ae56afd9a928e0629470095dff0324c6856fc45ee51a8efcfa622cc22edaa07ed40814d3b13851d62b27d144e9858e5209a6cf70fd3651f081e8",
+   "sha1": "ea7e7247132cb3acacadd96b2b6b635c4cc63a74"
+  },
+  "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/rnhiaw3t/bettercombat-forge-1.9.0%2B1.20.1.jar",
+  "filename": "bettercombat-forge-1.9.0+1.20.1.jar",
+  "primary": true,
+  "size": 1054339,
+  "file_type": null
+ },
+ "4d616e1ccef4c55e14b04ca63228d826f4fdda5e": {
+  "id": "bp4r1bAl",
+  "hashes": {
+   "sha512": "8b889b43dcbdb4882a4144d41b49f7e14f567abe24041cc9577082fa6f653795796966d203bb2870c55419ee24aaa15a743ae17dc515a33d24e60f3619f5a27f",
+   "sha1": "4d616e1ccef4c55e14b04ca63228d826f4fdda5e"
+  },
+  "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/8wmEhUSt/born_in_chaos_%5BForge%5D1.20.1_1.7.5.jar",
+  "filename": "born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+  "primary": true,
+  "size": 11839865,
+  "file_type": null
+ },
+ "9649282f21d2c8c5a9b7be819b42a68f16fb4194": {
+  "id": "dKrMWPAW",
+  "hashes": {
+   "sha1": "9649282f21d2c8c5a9b7be819b42a68f16fb4194",
+   "sha512": "63b799f6a435851c623caabc9d5209716a81151e7f2f06ff5947dce7e74ffad9da9cf952c9256c23ec4e15e29dbd7d982cb0c8367b1e8ef319aeee496126ff9d"
+  },
+  "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/XDxq18VI/cloth-config-11.1.165-forge.jar",
+  "filename": "cloth-config-11.1.165-forge.jar",
+  "primary": true,
+  "size": 1182234,
+  "file_type": null
+ },
+ "4ff92ecd8df9b5a280330f68ef9c7a8a2300b23f": {
+  "id": "y8DgAdCg",
+  "hashes": {
+   "sha512": "0839e7b1a83dcc7a5eb42824d46ca4544a3f4ac376bd12a85509da00ae2737d836aaebf6fed6d2aa05ebcd816cff26dc3febe3b32f531b3ca3814ba2ade9c782",
+   "sha1": "4ff92ecd8df9b5a280330f68ef9c7a8a2300b23f"
+  },
+  "url": "https://cdn.modrinth.com/data/wGKYL7st/versions/532t65Zz/combatroll-forge-1.3.3%2B1.20.1.jar",
+  "filename": "combatroll-forge-1.3.3+1.20.1.jar",
+  "primary": true,
+  "size": 217962,
+  "file_type": null
+ },
+ "78a776f057588a84a86c57dbe376b9b26f69f2c4": {
+  "id": "jbMUxYmW",
+  "hashes": {
+   "sha1": "78a776f057588a84a86c57dbe376b9b26f69f2c4",
+   "sha512": "c9ddf7d243aac2cbf88fc2fd7e71ce4470354765d602dadf0fa68105a0561cb14b482c60d9e04084845bcf2237442d913888dcfb45b392bc700b0f3470517c96"
+  },
+  "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar",
+  "filename": "corpse-forge-1.20.1-1.0.23.jar",
+  "primary": true,
+  "size": 245643,
+  "file_type": null
+ },
+ "b309bd4803d5fcf27397b5ea60bbe4bb332bc809": {
+  "hashes": {
+   "sha1": "b309bd4803d5fcf27397b5ea60bbe4bb332bc809",
+   "sha512": "ec1e471ce72c5e920d110ef38ba6bb2d256fdca62e1a4edde1761021b394e40717943af53e64a57e332e1d2aea8fc8666d88bb8ca7bc624d526ecfc460535f3d"
+  },
+  "size": 3503813,
+  "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/1UfKorj6/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar"
+ },
+ "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480": {
+  "id": "GysXk2hT",
+  "hashes": {
+   "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87",
+   "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
+  },
+  "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+  "filename": "curios-forge-5.14.1+1.20.1.jar",
+  "primary": true,
+  "size": 398066,
+  "file_type": null
+ },
+ "bb2fa8f3e493af16af9160d049f96c614a1faf2f": {
+  "id": "ap13BApr",
+  "hashes": {
+   "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+   "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9"
+  },
+  "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+  "filename": "embeddium-0.3.31+mc1.20.1.jar",
+  "primary": true,
+  "size": 1320675,
+  "file_type": null
+ },
+ "07642eb0a0ad168c1299bf33ca41a8f044d9f42e": {
+  "id": "nqr9Lyer",
+  "hashes": {
+   "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e",
+   "sha512": "064a3b6f7bc625fe3dfe467eae4533cc7c53df4eacba53d81d945881900d906d1491875038cd1971806295d4150e0f44cfb70c7d982f3a86cb744771c0839ac3"
+  },
+  "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar",
+  "filename": "entityculling-forge-1.12.3-mc1.20.1.jar",
+  "primary": true,
+  "size": 1532642,
+  "file_type": null
+ },
+ "23b7544ab3ebd1ab9c88255434ff9dc7f217766b": {
+  "id": "GkvxZ58J",
+  "hashes": {
+   "sha512": "cc95056c371c4588d7e5f26509f58118f2335faa6985832cb9df0814877ac8b0aee7910dc5d30953b8b3571d7b6a99d76871a22f55f8f415266185ce6ec2285e",
+   "sha1": "23b7544ab3ebd1ab9c88255434ff9dc7f217766b"
+  },
+  "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/7ZdJbCOx/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+  "filename": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
+  "primary": true,
+  "size": 174387,
+  "file_type": null
+ },
+ "417fb6ce8f52abf40bd9d0390371790f9576f8ba": {
+  "id": "5DAl5AST",
+  "hashes": {
+   "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+  },
+  "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+  "filename": "ferritecore-6.0.1-forge.jar",
+  "primary": true,
+  "size": 123034,
+  "file_type": null
+ },
+ "ca68c29d37e658d25e4281194b2b94d980268d89": {
+  "id": "zut5UH9h",
+  "hashes": {
+   "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
+   "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
+  },
+  "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+  "filename": "geckolib-forge-1.20.1-4.8.6.jar",
+  "primary": true,
+  "size": 1045192,
+  "file_type": null
+ },
+ "a26bba8e847880a7cfb11aafbd81b0aabd85f19d": {
+  "id": "EsAw7WwM",
+  "hashes": {
+   "sha512": "7fe3a5a42c72c220e4aad0f7e525d491fbc3efd90365c69dee45fe3bd68c84d3f12293200850aa919b599faf780d811c72b11b329aef1c1e9a6808bcf789a1a9",
+   "sha1": "a26bba8e847880a7cfb11aafbd81b0aabd85f19d"
+  },
+  "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/6XSg01MA/ImmediatelyFast-Forge-1.5.6%2B1.20.4.jar",
+  "filename": "ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+  "primary": true,
+  "size": 532088,
+  "file_type": null
+ },
+ "377824e9f0c6ee3085ed616841176e6f9c2fbe6b": {
+  "id": "YfBjCFFH",
+  "hashes": {
+   "sha1": "377824e9f0c6ee3085ed616841176e6f9c2fbe6b",
+   "sha512": "b2146d3b238517b8a42735b00a16775e1ddfbd7650f89873d8be6462a811bbeaf6cd64a885a0b7002444857dc20ff281ce61fda5f024ec9a00ae0b2d93441ecd"
+  },
+  "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/uj5RMnom/irons_lib-1.20.1-2.5.0.jar",
+  "filename": "irons_lib-1.20.1-2.5.0.jar",
+  "primary": true,
+  "size": 1178616,
+  "file_type": null
+ },
+ "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed": {
+  "id": "4ghh5fqx",
+  "hashes": {
+   "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
+   "sha512": "c370a1d5f63a4d1b0fc6102acb01bde5af0512cc3aa8ef501f02c14b38ebc26eb12860dc1107b53128920b99919ffdd7850faffae2e4b3af3e16b243b16938f9"
+  },
+  "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar",
+  "filename": "irons_spellbooks-1.20.1-3.16.4.jar",
+  "primary": true,
+  "size": 15553271,
+  "file_type": null
+ },
+ "0b53c19954302e859526d7a1e0d6d4009bf7956f": {
+  "id": "S1cjFWyk",
+  "hashes": {
+   "sha512": "24bda06eecafad150a80b8492a49aa462ff06fcc717f839ffce716e054bc1b8e9461eb7501210f998456a5ce390c3203acd710f6567783f127f1633094fc536c",
+   "sha1": "0b53c19954302e859526d7a1e0d6d4009bf7956f"
+  },
+  "url": "https://cdn.modrinth.com/data/XLsvc8Ld/versions/tW0HiAWr/irons_spells_js-1.20.1-6.5-3.16-r3-release.jar",
+  "filename": "irons_spells_js-1.20.1-6.5-3.16-r3-release.jar",
+  "primary": true,
+  "size": 345463,
+  "file_type": null
+ },
+ "309d44c2b0e96947979440ce58da9e246cc10612": {
+  "id": "KphQ3y8H",
+  "hashes": {
+   "sha1": "309d44c2b0e96947979440ce58da9e246cc10612",
+   "sha512": "4f3db3bd2ef6e1e1faef00c48de7c5f3387577ea927359784b130e8fbddb3ede3bae2ef934ec5be564959cbd8610895fe02ca72fc370e120292ca67fe4f26f1c"
+  },
+  "url": "https://cdn.modrinth.com/data/NfYqagMx/versions/5aPgYRFx/iss_magicfromtheeast-1.20.1-1.1.3.jar",
+  "filename": "iss_magicfromtheeast-1.20.1-1.1.3.jar",
+  "primary": true,
+  "size": 1688810,
+  "file_type": null
+ },
+ "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5": {
+  "id": "Ttg1UoRp",
+  "hashes": {
+   "sha1": "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5",
+   "sha512": "61411362ec1d9881bcc5ce23f69752c7531a41a34c5897e4859e6e1314057c93016d10c965c43a125980ac9c777234cbe2ffe8c1d437531dbc1b485983a98567"
+  },
+  "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar",
+  "filename": "Jade-1.20.1-Forge-11.13.4.jar",
+  "primary": true,
+  "size": 553523,
+  "file_type": null
+ },
+ "b937806f542099faf1b8df9b88ab425158a55183": {
+  "id": "4ylujBay",
+  "hashes": {
+   "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+   "sha512": "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910"
+  },
+  "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+  "filename": "jei-1.20.1-forge-15.75.0.244.jar",
+  "primary": true,
+  "size": 6629966,
+  "file_type": null
+ },
+ "526e788a9b38afc5171fab49b64a5a54e1bb25d7": {
+  "id": "yFb0sCud",
+  "hashes": {
+   "sha512": "84568db84d4486e70ddd06c280b6ec69657d53e99cdd1d974db40bf53397ce2fd371e8dd0567fd06f757f2bb6e802a5c54de73f70033f9236dad04b316d33462",
+   "sha1": "526e788a9b38afc5171fab49b64a5a54e1bb25d7"
+  },
+  "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "primary": true,
+  "size": 276231,
+  "file_type": null
+ },
+ "8b0cc9797d4ed00fd2d1002d58960af8b32012ae": {
+  "id": "CU9nijIc",
+  "hashes": {
+   "sha512": "71ef9e5eb5f3bead86b635b42ad305d075c6487e631217b281d938193dcdc5fe0ff6bae8c86dd4e069726223a66e8690c0610f736c5a62910f60fd80edd575c1",
+   "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae"
+  },
+  "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar",
+  "filename": "kubejs-forge-2001.6.5-build.26.jar",
+  "primary": true,
+  "size": 1658792,
+  "file_type": null
+ },
+ "4f1165cb39521292e826b471b4808bb89f0f4f3f": {
+  "id": "L8xzO2Tf",
+  "hashes": {
+   "sha1": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
+   "sha512": "0dccedd79e3e555f5a38075612d91aec23e1f6ca674e7637ea88c669095b44554385abb75826dfa5a0170585c6b3c3b6d9465bed049c0186d80f75d88f45c5e8"
+  },
+  "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
+  "filename": "L_Enders_Cataclysm-3.31.jar",
+  "primary": true,
+  "size": 73916104,
+  "file_type": null
+ },
+ "79d0404f87fa066480b18c844c1e0b1c5f5475f9": {
+  "id": "9oKytVQa",
+  "hashes": {
+   "sha1": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
+   "sha512": "a7cf6c9bf27a77b45efe434a166f9c99efdb6db14e5d88ce8417c6364aea9d250a9f43627e9e0ac162e106517fccf51cebb5035852c8449fb7fb299a083770c4"
+  },
+  "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
+  "filename": "lionfishapi-3.0.jar",
+  "primary": true,
+  "size": 101931,
+  "file_type": null
+ },
+ "804deb0bd34d69cad873170642b9d7e47fa0d6ad": {
+  "id": "E51LIj3F",
+  "hashes": {
+   "sha512": "c03a07caf451a272f8027a47bb951db73f19bb24d603b61f0328a1769568a98f3912ec6b7bf39218062add102cb8fa7b29ae4ca73731cfa2db09eaac8fcf1033",
+   "sha1": "804deb0bd34d69cad873170642b9d7e47fa0d6ad"
+  },
+  "url": "https://cdn.modrinth.com/data/fJFETWDN/versions/wltVDhRB/lootjs-forge-1.20.1-2.13.1.jar",
+  "filename": "lootjs-forge-1.20.1-2.13.1.jar",
+  "primary": true,
+  "size": 242267,
+  "file_type": null
+ },
+ "1ec77a7df8adbf3290a296bf25b8f99f37a60020": {
+  "id": "mVSbM8JG",
+  "hashes": {
+   "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+   "sha512": "a04c6371376bfdac2b10cbb2bb9af7ded10ac26faaeb252b59aab2f02c2b2064c2c4ab665fb6ea218243e89d6f237d878c6951638bb948edead2c0a604dd023a"
+  },
+  "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar",
+  "filename": "lootr-forge-1.20-0.7.35.94.jar",
+  "primary": true,
+  "size": 463485,
+  "file_type": null
+ },
+ "602bcad5fcb9f7a49c57f897cf4abe28bc8261d7": {
+  "id": "XLwp6YHY",
+  "hashes": {
+   "sha1": "602bcad5fcb9f7a49c57f897cf4abe28bc8261d7",
+   "sha512": "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d"
+  },
+  "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar",
+  "filename": "Mantle-1.20.1-1.11.128.jar",
+  "primary": true,
+  "size": 1668148,
+  "file_type": null
+ },
+ "09eb067de398e56ae691a94cbf3b25eb5c77b24c": {
+  "id": "g47wzAx5",
+  "hashes": {
+   "sha1": "09eb067de398e56ae691a94cbf3b25eb5c77b24c",
+   "sha512": "e7aeee5da78a1d571c89cafb907f60acf33527cf99fd18b44209bbad1bc907eba9a9a920687786dfd1abf00944e7a1400c764c36089aabe307110c526b884bac"
+  },
+  "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/MoVMSmoS/mezz_config-1.20.1-forge-0.7.4.jar",
+  "filename": "mezz_config-1.20.1-forge-0.7.4.jar",
+  "primary": true,
+  "size": 386919,
+  "file_type": null
+ },
+ "bc20cfdce8a6155cc03514e6e71c56d61284bc63": {
+  "id": "gptQ9TV2",
+  "hashes": {
+   "sha1": "bc20cfdce8a6155cc03514e6e71c56d61284bc63",
+   "sha512": "8c09f5d3ffc61800edd8ef963d962f168eaef893c68a3720ca1daec0f068c90ce2866a7533267a1b83dec70f129da007cad76c1dc92cd073d656880a81633f34"
+  },
+  "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bCLtNjlN/modernfix-forge-5.28.10%2Bmc1.20.1.jar",
+  "filename": "modernfix-forge-5.28.10+mc1.20.1.jar",
+  "primary": true,
+  "size": 1045859,
+  "file_type": null
+ },
+ "25ffcd175cc03650e38e60d3cb7b3e038d9d3345": {
+  "id": "RvKsA0a5",
+  "hashes": {
+   "sha1": "25ffcd175cc03650e38e60d3cb7b3e038d9d3345",
+   "sha512": "c1c5f7b8cba4dbbe57f8eb7150bea94a72076ef4ae923adf7fe1147eef703e4fedc7914a12d51fb4152faccaad94c4053ce3ff21cca8905bf2da17de61db43b0"
+  },
+  "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar",
+  "filename": "mowziesmobs-1.8.2.jar",
+  "primary": true,
+  "size": 36033850,
+  "file_type": null
+ },
+ "a8589de59cdd8fed9c29610e624063a2990e422b": {
+  "id": "viPwb7lc",
+  "hashes": {
+   "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+   "sha512": "885671553f322c3125557343a66260b0723e6ad474d6786b1f252712162fee6175666f6ec640969dd9e0e09a26e95a69c3ab3626d78341644d3c0c86a244939c"
+  },
+  "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar",
+  "filename": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+  "primary": true,
+  "size": 227495,
+  "file_type": null
+ },
+ "32fe1c807ac0c6aed8045260934f1ba6dc491361": {
+  "id": "7x4BjNFC",
+  "hashes": {
+   "sha1": "32fe1c807ac0c6aed8045260934f1ba6dc491361",
+   "sha512": "644529d6e0c11fd9d4d55090213649e5c12cc7f95aa3a180a2e4985012eb94ace058d112489474df0217309db08741729fe58989494c2aebbceb6f33d5161959"
+  },
+  "url": "https://cdn.modrinth.com/data/Ins7SzzR/versions/7lL1qFg0/Neat-1.20.1-41-FORGE.jar",
+  "filename": "Neat-1.20.1-41-FORGE.jar",
+  "primary": true,
+  "size": 30595,
+  "file_type": null
+ },
+ "984f774e71790deaec674c7587bd24e0711871b2": {
+  "id": "7aacZyV2",
+  "hashes": {
+   "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+   "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+  },
+  "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+  "filename": "oculus-mc1.20.1-1.8.0.jar",
+  "primary": true,
+  "size": 2851119,
+  "file_type": null
+ },
+ "79ebc5e66a5ee3ce92afb340e693d506e97361a0": {
+  "id": "fQjFdh6F",
+  "hashes": {
+   "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
+   "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
+  },
+  "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+  "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+  "primary": true,
+  "size": 188661,
+  "file_type": null
+ },
+ "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f": {
+  "id": "eAkdcybN",
+  "hashes": {
+   "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f",
+   "sha512": "c23990465e26336f476c3b05a897bcf0c8660ae7338756b325f6bf81d0dee34b609474c62293f394acac818637ab03f92c776d104c8b8e86f3786395f5c4d623"
+  },
+  "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
+  "filename": "Placebo-1.20.1-8.6.3.jar",
+  "primary": true,
+  "size": 282474,
+  "file_type": null
+ },
+ "16808f94a41d45d8e986b4e4ea6b02ba57fa058a": {
+  "id": "zO7j5ZkA",
+  "hashes": {
+   "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729",
+   "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a"
+  },
+  "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+  "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+  "primary": true,
+  "size": 181437,
+  "file_type": null
+ },
+ "f5f5f792473bb7b85ec221f75c5afb3740afb13a": {
+  "id": "8bFT1PQS",
+  "hashes": {
+   "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
+   "sha512": "7b59c491d72801257c740626faab8c14ed580db28493c474147341531bca3de5ea822d4042d3786ae619449b6f6ffc1001a1cdc1b9276ec900e57ab17dd8989a"
+  },
+  "url": "https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar",
+  "filename": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+  "primary": true,
+  "size": 713454,
+  "file_type": null
+ },
+ "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1": {
+  "hashes": {
+   "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+   "sha512": "4eb6a635f3eff3baa158539bd55344421cf69b15e28f7da8bf55f370a11c071f3525063a6f81b67fbfca550ad8aaab7e6208df87f65ca6ed2851edd46f032b58"
+  },
+  "size": 1798244,
+  "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar"
+ },
+ "2cb4af9d24eea23fbf4844ecac915a5633b020ac": {
+  "id": "DQOqlcUV",
+  "hashes": {
+   "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac",
+   "sha512": "36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8"
+  },
+  "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+  "filename": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+  "primary": true,
+  "size": 1350084,
+  "file_type": null
+ },
+ "5eb574c2ef223d1906e8cbff78b6eba6f40ec27a": {
+  "id": "r1Pqfwjt",
+  "hashes": {
+   "sha1": "5eb574c2ef223d1906e8cbff78b6eba6f40ec27a",
+   "sha512": "c6ba27ced7ea8ef74258b0586cff16acecad677ba26a83cfbf06b5a79cddda7e4f74291a701013c2c198a59e4112a46418a9dbc05f3ef75d49ff27300cac0135"
+  },
+  "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/ZEoB1nOm/sophisticatedcore-1.20.1-1.5.49.2538.jar",
+  "filename": "sophisticatedcore-1.20.1-1.5.49.2538.jar",
+  "primary": true,
+  "size": 1817732,
+  "file_type": null
+ },
+ "8a9a09e625ee106cf8befa953c372af4e955116c": {
+  "id": "OmGvJk7b",
+  "hashes": {
+   "sha1": "8a9a09e625ee106cf8befa953c372af4e955116c",
+   "sha512": "e8b78225f379249b0edf0ddcb2b84aed4bf8712e1fb1a5faae9a17c0ac6ff2c697a684c0dd9b5ea4af1e0e2bfb3eeb206e1c16f4900a38d270592ced6115adea"
+  },
+  "url": "https://cdn.modrinth.com/data/rxIIYO6c/versions/Fv0zTUuh/TConstruct-1.20.1-3.12.1.231.jar",
+  "filename": "TConstruct-1.20.1-3.12.1.231.jar",
+  "primary": true,
+  "size": 23870231,
+  "file_type": null
+ },
+ "79e1409b8db4ce86df9d6d6730f09c4bd8860a30": {
+  "id": "yiGKzGuD",
+  "hashes": {
+   "sha512": "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d",
+   "sha1": "79e1409b8db4ce86df9d6d6730f09c4bd8860a30"
+  },
+  "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar",
+  "filename": "Terralith_1.20.x_v2.5.4.jar",
+  "primary": true,
+  "size": 3156901,
+  "file_type": null
+ },
+ "8b70aed9e35ad78fdc2f9fcb94a29dc64ba8d757": {
+  "id": "JRtiLjfO",
+  "hashes": {
+   "sha1": "8b70aed9e35ad78fdc2f9fcb94a29dc64ba8d757",
+   "sha512": "ac5a057a9fdafa851fca05be77ba68548082119e0b7ac19f2197e418da703bf60f341e65ec76ddc73003682b89159850f6b9dff65147df3c0c9b8e6f58460ce0"
+  },
+  "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar",
+  "filename": "toms_storage-1.20-1.7.1.jar",
+  "primary": true,
+  "size": 520148,
+  "file_type": null
+ },
+ "61952fb248a9689fe46d5ffb223fcc41e31fef1a": {
+  "id": "jv5qPLqn",
+  "hashes": {
+   "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+   "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a"
+  },
+  "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+  "filename": "waystones-forge-1.20.1-14.1.21.jar",
+  "primary": true,
+  "size": 536782,
+  "file_type": null
+ },
+ "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa": {
+  "id": "QSSAoOu3",
+  "hashes": {
+   "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+   "sha512": "9c566a2b9537c37b438a38a060cc251187e6643e96522466c50c90c7fa747a4e4edc3a5fff0f31fb042e1eeefd047df2a57d1bbe6a3d741837cef8cdb6426a25"
+  },
+  "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
+  "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+  "primary": true,
+  "size": 2196194,
+  "file_type": null
+ },
+ "6715c1d3758a3805589d82c41dc581537fe185cd": {
+  "id": "WbgjvUJk",
+  "hashes": {
+   "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+   "sha512": "a8c775ad1645cd3dc922072955fff65f7874bd6a1c99e6a61d370e7a9a5880e450ba61dafa6c719ad8f719fcff3b17ec6124b7f47288009547b4b136d81e5657"
+  },
+  "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+  "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+  "primary": true,
+  "size": 1429424,
+  "file_type": null
+ },
+ "af584b690f5646c6032002b58abc4591beed3833": {
+  "id": "i3C7x3NM",
+  "hashes": {
+   "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889",
+   "sha1": "af584b690f5646c6032002b58abc4591beed3833"
+  },
+  "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+  "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+  "primary": true,
+  "size": 370524,
+  "file_type": null
+ },
+ "31b386b2dbaa4933e0a10ccdfb25f56da16931a6": {
+  "id": "RbaoyNmh",
+  "hashes": {
+   "sha512": "30ce20533c9a2cc11608120dd7d5fb0f9b48e11873eb1a653d2d88022d351f2c25b316b63df0dbc693de598e0f1c768a36865e0759dbab23e2f2e36a3918470a",
+   "sha1": "31b386b2dbaa4933e0a10ccdfb25f56da16931a6"
+  },
+  "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+  "filename": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+  "primary": true,
+  "size": 918012,
+  "file_type": null
+ },
+ "67a9e1c2ff126ab54cea8e0709d178915243039e": {
+  "id": "20GJ2A86",
+  "hashes": {
+   "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8",
+   "sha1": "67a9e1c2ff126ab54cea8e0709d178915243039e"
+  },
+  "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+  "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+  "primary": true,
+  "size": 792381,
+  "file_type": null
+ },
+ "4e7bf109981593061b8100bc8bf23e1c9bbcbb76": {
+  "id": "Dukk2aPF",
+  "hashes": {
+   "sha1": "4e7bf109981593061b8100bc8bf23e1c9bbcbb76",
+   "sha512": "a51b76fc41d19276bea2ebe081b153d3be53c502ef9de93593990f8b7bf644e3e4fd4cff17477abce16692f23aff3077be1762606f10ca1058771741ad652e2e"
+  },
+  "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/Izqhg3Va/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "filename": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "primary": true,
+  "size": 387111,
+  "file_type": null
+ },
+ "0b3c8556983895fea980247bb4d437ca535e7259": {
+  "id": "P1snj1sE",
+  "hashes": {
+   "sha1": "0b3c8556983895fea980247bb4d437ca535e7259",
+   "sha512": "433d84ca6a8f223376bc8e30c7ca2407294876c2fe8ef51fec9f12358b5b4f84c76031abba74a256eec12146817690224b141668890ebba99decd411d6b37b9c"
+  },
+  "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+  "filename": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+  "primary": true,
+  "size": 806652,
+  "file_type": null
+ },
+ "889cd16a93764d1d6af2e2dda5bbc286a2683e7a": {
+  "id": "Zac5LP1S",
+  "hashes": {
+   "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b",
+   "sha1": "889cd16a93764d1d6af2e2dda5bbc286a2683e7a"
+  },
+  "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "filename": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "primary": true,
+  "size": 619255,
+  "file_type": null
+ },
+ "d8e74ed19903752a97ed0e1d2b1a8bf378bc252f": {
+  "id": "6GQuMAm6",
+  "hashes": {
+   "sha1": "d8e74ed19903752a97ed0e1d2b1a8bf378bc252f",
+   "sha512": "2c67db8caf355f2e3b4a6f2b99c64abfa3b084163b38e18aba7f8ad0fb297fab3bfa7a61cd6bff5391fdaad185ed8233f22080a2cd35f1428d2d04dbfdf10a1d"
+  },
+  "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+  "filename": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+  "primary": true,
+  "size": 1033262,
+  "file_type": null
+ },
+ "3730238c56edca4bb5b2238e1314aec572ced385": {
+  "id": "EPZBayXh",
+  "hashes": {
+   "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4",
+   "sha1": "3730238c56edca4bb5b2238e1314aec572ced385"
+  },
+  "url": "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+  "filename": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+  "primary": true,
+  "size": 473564,
+  "file_type": null
+ }
+}

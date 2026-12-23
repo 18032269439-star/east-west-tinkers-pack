@@ -1,0 +1,153 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter3"
+	group: ""
+	id: "664C32643150BA87"
+	images: [{
+		alpha: 170
+		height: 8.125d
+		image: "kubejs:textures/gui/quest_background.png"
+		order: -1
+		rotation: 0.0d
+		width: 13.0d
+		x: 3.75d
+		y: 0.0d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["51FE6D630A5E64AA"]
+			description: ["击杀灾变终局 Boss 先驱者（The Harbinger）。"]
+			id: "33CA29DBC9C49885"
+			rewards: [{
+				id: "686694C8AA611B0B"
+				type: "xp"
+				xp: 1000
+			}]
+			subtitle: "The Harbinger"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "6EDA4A3321386A63"
+				type: "kill"
+				value: 1L
+			}]
+			title: "终局：先驱者"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["51FE6D630A5E64AA"]
+			description: ["击杀灾变终局 Boss 利维坦（The Leviathan）。它在水外无敌，选好战场。"]
+			id: "0ECE89FB6F5E43C3"
+			rewards: [
+				{
+					count: 2
+					id: "1D2917D0295F728C"
+					item: { Count: 2, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					id: "690369B7C13FA0E8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "The Leviathan"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "56E393B93E212354"
+				type: "kill"
+				value: 1L
+			}]
+			title: "终局：利维坦"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33CA29DBC9C49885"]
+			description: ["击杀灾变终局 Boss 焰魔（Ignis）。它的焰钢锭是传奇墨水的关键材料。"]
+			id: "6DE964AA6ED614B4"
+			rewards: [
+				{
+					id: "20DFF86CF63F7C41"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					id: "25C711792EABFF3D"
+					item: "kubejs:ignis_vanquisher_badge"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "139E745F97E32479"
+					item: { Count: 8, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			subtitle: "Ignis"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "10329E8E5F82F798"
+				type: "kill"
+				value: 1L
+			}]
+			title: "终局：焰魔"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			description: ["合成传奇墨水。本整合包已改配方：灵魂结晶、史诗墨水与焰魔的焰钢锭缺一不可（灾变 Boss 也有概率直接掉落）。"]
+			id: "2E541748D059D069"
+			rewards: [{
+				id: "0716CFD07BF42681"
+				type: "xp"
+				xp: 800
+			}]
+			subtitle: "灵魂结晶 + 史诗墨水 + 焰钢锭"
+			tasks: [{
+				id: "76CA1E65247BB891"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			title: "传奇墨水"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E541748D059D069"]
+			description: ["为毕业长杖/法典添加终局能力强化（扩容 / 奥术过载 / 大法师洞察 +1 等级），铸成满词条、双流派兼修的太初法宝。完成后勾选——全 Boss 制霸，双脉归一。"]
+			id: "12C5ED027F3A4271"
+			rewards: [
+				{
+					id: "5756C6918A9C3F73"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "65E656D57B2949E0"
+					item: "kubejs:destiny_medal"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "06F84DDAD26387F1"
+					item: { Count: 8, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			subtitle: "双流派兼修"
+			tasks: [{
+				id: "65AAC96BA7812D98"
+				title: "已为毕业长杖/法典添加终局能力强化"
+				type: "checkmark"
+			}]
+			title: "太初法宝 · 毕业"
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+	title: "第三章：太初法宝"
+}
