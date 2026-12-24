@@ -287,11 +287,11 @@
 ---
 
 <!-- mrpack-build:start -->
-## PCL 导入包（.mrpack）打包记录（2026-12-20）
+## PCL 导入包（.mrpack）打包记录（2026-12-23）
 
-- 产物：`EastWestTinkers-1_3_0.mrpack`（项目根目录），2872844 字节（约 2.7 MB），sha256 `50704ccb76c348fdd1ceb6212f84bac695477f6fd53b35ecd9acf0ef5bcd0295`，包内共 79 个条目。
+- 产物：`EastWestTinkers-1_3_1.mrpack`（项目根目录），2880998 字节（约 2.7 MB），sha256 `70856d247b3f4f5e4ff564d29fcc5a45c779f3d0984eb3247b0ea54ab46af089`，包内共 87 个条目。
 - 结构：`modrinth.index.json` 在包根目录；dependencies 为 Minecraft 1.20.1 / Forge 47.4.29。
-- 62 个 jar 分布：57 个走 Modrinth 官方 CDN 引用（index 的 files，导入时启动器联网下载，哈希/大小已与本地逐一核对一致）；5 个查不到哈希或为自研、直接内置在 `overrides/mods/`：`destinyui-1.3.0.jar`、`ftb-library-forge-2001.2.13.jar`、`ftb-quests-forge-2001.4.22.jar`、`ftb-teams-forge-2001.3.2.jar`、`tinkers_spellbooks-1.20.1-forge-1.0.0.jar`。
+- 62 个 jar 分布：57 个走 Modrinth 官方 CDN 引用（index 的 files，导入时启动器联网下载，哈希/大小已与本地逐一核对一致）；5 个查不到哈希或为自研、直接内置在 `overrides/mods/`：`destinyui-1.3.1.jar`、`ftb-library-forge-2001.2.13.jar`、`ftb-quests-forge-2001.4.22.jar`、`ftb-teams-forge-2001.3.2.jar`、`tinkers_spellbooks-1.20.1-forge-1.0.0.jar`。
 - overrides 整套放入：`config/ftbquests/` 全部 7 个文件（序章+三章+命格图鉴）与 `kubejs/` 全部文件（命石系统、互锁、掉落平衡、贴图、武器动作数据），与源目录逐文件核对一致；server/、client-test/、存档、日志未进包。
 - env：Oculus 客户端 required / 服务端 unsupported（纯客户端光影，服务器装了会崩）；其余全部双端 required。
 - 验证：打包脚本 `build_mrpack.py` 内置完整性检查（62 jar 全 accounted、任务书章节与 kubejs 关键脚本齐全，缺了报错退出）并对成品本身复验——条目清单、index 哈希/大小、overrides 逐文件一致、模拟全新解压结构，全部通过。以后重打包跑 `python3 build_mrpack.py`。
@@ -336,3 +336,13 @@
 - **实测**：服务器无头 Done (7.413s)，startup 5/5、server 8/8 脚本 0 错误，配方 Added 12/0 failed（道印 6 条），FTB 5 章 37 任务加载无报错，控制台 give 道印/recipe give 均 No player was found（ID 解析通过，对照不存在物品 Unknown item），/skill 各 id 控制台无报错（指令已注册），日志 ERROR 0，干净停服。客户端脚本 node 语法核查全过、destinyui 编译打包核查贴图类齐全；客户端无头启动当时卡在本机 log4j 启动环境（ModernFix mixin ClassMetadataNotFound Logger，launch.sh 模块路径问题，与整合包内容无关），未完成到主菜单验证。**2026-12-20 晚补验通过**：按官方版本 JSON 修正启动拼法（log4j-api/core/slf4j2-impl 只进 classpath、不进模块路径，模块路径与官方一致；旧 launch.sh 正好反了），client-test 62 jar 全包（含 destinyui 1.3.0，modlist 已确认）Xvfb 无头启动到主菜单（Game took 135.693s，图集创建齐全、无缺失贴图），KubeJS startup 5/5、client 4/4 脚本 0 错误 0 警告，无 destinyui/命石/道印/轮盘相关错误；其余 12 条 ERROR 均为既有无害项（GeckoLib 动画解析 4、Mowzie's grottol 模型 2、Embeddium taint 提示 1、无声卡 1、Yggdrasil/Patreon/Xaero 网络提示 4）；SIGTERM 干净结束进程。1.3.0 实测至此补齐。
 - **打包**：EastWestTinkers-1_3_0.mrpack（2872844 字节，约2.7MB，sha256 50704ccb76c348fdd1ceb6212f84bac695477f6fd53b35ecd9acf0ef5bcd0295），完整性检查全过，旧包未动。
 - 未验（等真人）：克制/道印实际伤害与蓝耗、道印护符槽佩戴、轮盘三扇区手感与锁定显示、七技能实际效果与蓝耗、地盘渲染观感与多人可见性、确认页警告排版。
+
+## 1.3.1：UI 审计修复（2026-12-23）
+
+- **文案缺词**：按 UI 审计报告修复 13 处【】被删文案（命石/洗髓丹/太初至宝 tooltip、定命提示补系别名、洗髓已达【史诗】等）+ 全仓 grep 额外 8 处同类（命盘卡提示、请先使用【命石】、洗髓失败补当前等阶等），空色码残留清零。
+- **kubejs lang**：新增 `kubejs/assets/kubejs/lang/zh_cn.json` 与 `en_us.json`（各 24 键：12 个六系法术强度/抗性属性名 + 6 个伤害类型死亡信息含 .player 变体）。
+- **中文词条补全 197 条**：ftbteams 90（此前无中文）、ftblibrary 46、ftbquests 46、irons_spellbooks 8、curios 5、iss_magicfromtheeast 2（玉光/浴血），放 `kubejs/assets/<命名空间>/lang/zh_cn.json` 差集覆盖，占位符逐条核对。
+- **轮盘/logo**：SkillWheelScreen 锁定文字下移至标签下方不压图标；destinyui mods.toml 加 logoFile（定盘贴图 128px），升 **1.3.1**（4468ff68…），三处已替换；build-manual.sh 版本号改读 gradle.properties。
+- **实测**：服务器无头 Done (7.370s)，startup 5/5、server 8/8 脚本 0 错误，FTB 5 章 37 任务无报错，日志 ERROR 仅 Patreon SSL 无害项，干净停服。客户端 Xvfb 无头到主菜单（Game took 155.914s），startup 5/5、client 4/4 脚本 0 错误，无 destinyui/缺贴图错误；其余 ERROR 既有无害项（GeckoLib 动画、Mowzie's grottol、Embeddium taint、Xaero 网络、无声卡）。
+- **打包**：EastWestTinkers-1_3_1.mrpack（2880998 字节，sha256 70856d24…），完整性检查全过，旧包未动；配 `1.3.1真人验收清单.md`。
+- 未验（等真人）：修复文案与中文词条实际显示、轮盘锁定文字位置、模组列表 logo，及 1.3.0 沿用未验项。

@@ -1,0 +1,7 @@
+{
+  "commands.curios.drop.success": "栏位 %s 中属于 %s 的物品已掉落",
+  "commands.curios.dropAll.success": "已掉落 %s 所有栏位中的物品",
+  "commands.curios.replace.success": "栏位 %s（属于 %s）已替换为 %s",
+  "gui.curios.toggle.cosmetics": "切换装饰品显示",
+  "gui.curios.page": "第 %d / %d 页"
+}

@@ -4,8 +4,8 @@
 // - 玩家首次进入世界自动获得 1 颗
 // - 右键命石由 destinyui 附属 mod 打开独立全屏界面选系，
 // 选定后随机抽取初始等阶: 普通(55%) / 卓越(30%) / 史诗(12%) / 极致(3%)
-// - 最高只能洗到，无法洗出
-// - 可将当前系别直接晋升至
+// - 【洗髓丹】最高只能洗到【史诗】，无法洗出【极致】
+// - 【太初至宝】可将当前系别直接晋升至【极致】
 // - 数值平衡 (混沌系无额外超模机制，主打全系 0 惩罚 + 稳定无克制):
 // 五行: 本系 +10%/+30%/+60%/+100%，异系 -10%/-20%/-35%/-50%
 // 混沌: 本系 +10%/+12%/+16%/+20%，异系 0% 惩罚，不触发五行克制/被克制
@@ -141,9 +141,9 @@ particles(server, p, 'soul_fire_flame', 0.3, 0.5, 0.05, 32)
 
 // ---------- 命盘卡（状态展示） ----------
 function nextTierHint(tierIdx) {
-if (tierIdx === 0) return '可使用晋升（65% 升卓越，保底不掉级）'
-if (tierIdx === 1) return '可使用晋升（40% 升史诗，保底不掉级）'
-if (tierIdx === 2) return '史诗封顶，仅可入极致'
+if (tierIdx === 0) return '可使用【洗髓丹】晋升（65% 升卓越，保底不掉级）'
+if (tierIdx === 1) return '可使用【洗髓丹】晋升（40% 升史诗，保底不掉级）'
+if (tierIdx === 2) return '史诗封顶，仅可借【太初至宝】晋入【极致】'
 return '已臻极致，天命圆满'
 }
 
@@ -183,7 +183,7 @@ const p = event.player
 if (!p.persistentData.getBoolean('gotDestinyStone')) {
 p.give('kubejs:destiny_stone')
 p.persistentData.putBoolean('gotDestinyStone', true)
-p.tell('§e§f你获得了一颗 §e§l命石§f，右键使用以择定五行或混沌命格！')
+p.tell('§e§l【命石】§f你获得了一颗 §e§l命石§f，右键使用以择定五行或混沌命格！')
 }
 })
 
@@ -194,13 +194,13 @@ if (String(event.hand).toLowerCase().indexOf('main') === -1) return
 const p = event.player
 const server = event.server
 if (!p.persistentData.contains('destinySchool')) {
-p.tell('§c请先使用选择命格！')
+p.tell('§c请先使用【命石】选择命格！')
 return
 }
 const school = p.persistentData.getString('destinySchool')
 const cur = p.persistentData.getInt('destinyTier')
 if (cur >= 2) {
-p.tell('§e你的命格已达或更高，洗髓丹无法再提升！（极致仅限开局抽取或太初至宝）')
+p.tell('§e你的命格已达【史诗】或更高，洗髓丹无法再提升！（极致仅限开局抽取或太初至宝）')
 return
 }
 event.item.shrink(1)
@@ -208,9 +208,9 @@ const next = rollWashTier(cur)
 p.persistentData.putInt('destinyTier', next)
 if (next > cur) {
 washFeedback(server, p, school, cur, next)
-p.tell('§b§f你的命格等阶提升至 ' + TIER_META[next].label + ' ' + TIER_META[next].symbol + ' ' + TIER_META[next].bar + '§f！')
+p.tell('§b【洗髓丹】§f你的命格等阶提升至 ' + TIER_META[next].label + ' ' + TIER_META[next].symbol + ' ' + TIER_META[next].bar + '§f！')
 } else {
-p.setStatusMessage(Text.of('§7灵气未聚，命格仍停留于'))
+p.setStatusMessage(Text.of('§7灵气未聚，命格仍停留于 ' + TIER_META[cur].label))
 playSound(server, p, 'block.fire.extinguish', 0.8, 0.7)
 particles(server, p, 'smoke', 1, 0.4, 0.02, 12)
 p.tell('§7命格仍停留在 ' + TIER_META[cur].label + '§7，再接再厉。')
@@ -222,19 +222,19 @@ if (String(event.hand).toLowerCase().indexOf('main') === -1) return
 const p = event.player
 const server = event.server
 if (!p.persistentData.contains('destinySchool')) {
-p.tell('§c请先使用选择命格！')
+p.tell('§c请先使用【命石】选择命格！')
 return
 }
 const cur = p.persistentData.getInt('destinyTier')
 if (cur >= 3) {
-p.tell('§6你已是命格，无需再使用太初至宝。')
+p.tell('§6你已是【极致】命格，无需再使用太初至宝。')
 return
 }
 event.item.shrink(1)
 p.persistentData.putInt('destinyTier', 3)
 const school = p.persistentData.getString('destinySchool')
 supremeFeedback(server, p, school,
-'§6§l§e' + p.profile.name + ' §f借太初至宝之力，将' + SCHOOL_META[school].label + '命格晋升至 §6§l极致 ✦§f！')
+'§6§l✦ §e' + p.profile.name + ' §f借太初至宝之力，将' + SCHOOL_META[school].label + '命格晋升至 §6§l极致 ✦§f！')
 })
 
 // 3. 手持法杖时 ActionBar 瞬显命格（切换到法杖时闪一次，不刷屏）
@@ -314,10 +314,10 @@ p.inventory.clear('kubejs:destiny_stone')
 
 const info = SCHOOL_META[school]
 const t = TIER_META[tier]
-p.tell('§e§f你选择了，初始等阶：' + t.label + ' ' + t.symbol + ' ' + t.bar + '§f！')
+p.tell('§e【命石】§f你选择了 ' + info.code + info.label + '§f，初始等阶：' + t.label + ' ' + t.symbol + ' ' + t.bar + '§f！')
 if (tier === 3) {
 supremeFeedback(server, p, school,
-'§6§l§e' + p.profile.name + ' §f开启命石竟直接抽中了 §6§l极致 ✦·' + info.label + '§f！')
+'§6§l✦ §e' + p.profile.name + ' §f开启命石竟直接抽中了 §6§l极致 ✦·' + info.label + '§f！')
 } else {
 playSound(server, p, 'block.amethyst_block.chime', 1.0, 1.2)
 particles(server, p, 'enchant', 1, 0.6, 0.5, 30)

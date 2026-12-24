@@ -23,7 +23,7 @@ ItemEvents.tooltip(event => {
 JEIEvents.information(event => {
   FOCUS_TOOLTIPS.forEach(f => {
     event.addItem(f.id, [
-      Text.of('§e§f系别道印：佩戴于副手或 Curios 护符槽。'),
+      Text.of('§e【系别道印】§f佩戴于副手或 Curios 护符槽。'),
       Text.of('§f命格为' + f.school + '时，同系法术法强 +10%、法力消耗 -5%。'),
       Text.of('§7金锭边框 + 精炼玉 + 系别核心合成。')
     ])

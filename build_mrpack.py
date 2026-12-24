@@ -14,7 +14,7 @@
 一致、模拟全新解压结构）。以后重打包直接跑本脚本即可。
 
 用法：python3 build_mrpack.py
-产物：EastWestTinkers-1_3_0.mrpack（版本号下划线，避免传输丢后缀）
+产物：EastWestTinkers-1_3_1.mrpack（版本号下划线，避免传输丢后缀）
 同时把打包记录写入 manifest.md 的 mrpack 标记区（重复运行会替换该区）。
 """
 
@@ -34,8 +34,8 @@ CONFIG_DIR = ROOT / "config"
 KUBEJS_DIR = ROOT / "kubejs"
 
 PACK_NAME = "东方道术 × 西方魔法 × 匠魂"
-VERSION_ID = "1.3.0"
-OUTPUT = ROOT / "EastWestTinkers-1_3_0.mrpack"
+VERSION_ID = "1.3.1"
+OUTPUT = ROOT / "EastWestTinkers-1_3_1.mrpack"
 MINECRAFT_VERSION = "1.20.1"
 FORGE_VERSION = "47.4.29"  # 与 manifest.md 实测环境一致
 
@@ -86,6 +86,14 @@ REQUIRED_KUBEJS = [
     "kubejs/data/curios/tags/items/charm.json",
     "kubejs/config/common.properties",
     "kubejs/config/client.properties",
+    "kubejs/assets/kubejs/lang/zh_cn.json",
+    "kubejs/assets/kubejs/lang/en_us.json",
+    "kubejs/assets/ftbteams/lang/zh_cn.json",
+    "kubejs/assets/ftblibrary/lang/zh_cn.json",
+    "kubejs/assets/ftbquests/lang/zh_cn.json",
+    "kubejs/assets/irons_spellbooks/lang/zh_cn.json",
+    "kubejs/assets/curios/lang/zh_cn.json",
+    "kubejs/assets/iss_magicfromtheeast/lang/zh_cn.json",
 ]
 
 # 纯客户端模组：服务端 unsupported（服务器装了会崩，实测确认只有 Oculus）

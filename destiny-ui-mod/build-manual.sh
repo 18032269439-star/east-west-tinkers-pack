@@ -11,6 +11,7 @@ JAVAC="$JAVA_HOME/bin/javac"
 JAVA="$JAVA_HOME/bin/java"
 JAR="$JAVA_HOME/bin/jar"
 PACK_DIR="$(cd .. && pwd)"
+MOD_VERSION="$(grep '^mod_version=' gradle.properties | cut -d= -f2)"
 SERVER_LIBS="${SERVER_LIBS:-$PACK_DIR/server/libraries}"
 CLIENT_LIBS="${CLIENT_LIBS:-$HOME/workspace/mcclient/libraries}"
 CLIENT_NAMED="${CLIENT_NAMED:-$HOME/workspace/.tools/client-named.jar}"
@@ -64,14 +65,15 @@ mkdir -p build/manual-classes build/manual-resources build/manual-tools build/li
 find src/main/java -name '*.java' > build/sources.txt
 "$JAVAC" -proc:none -encoding UTF-8 -cp "$CP" -d build/manual-classes @build/sources.txt
 cp -R src/main/resources/. build/manual-resources/
-python3 - <<'PY'
+MOD_VERSION="$MOD_VERSION" python3 - <<'PY'
 from pathlib import Path
 for path in Path('build/manual-resources').rglob('*'):
     if path.is_file() and path.suffix in {'.toml', '.mcmeta', '.json'}:
         text = path.read_text(encoding='utf-8')
         text = text.replace('${mod_id}', 'destinyui')
         text = text.replace('${mod_name}', 'Destiny Stone UI')
-        text = text.replace('${mod_version}', '1.3.0')
+        import os
+        text = text.replace('${mod_version}', os.environ['MOD_VERSION'])
         text = text.replace('${minecraft_version}', '1.20.1')
         text = text.replace('${minecraft_version_range}', '[1.20.1,1.21)')
         text = text.replace('${forge_version}', '47.4.29')
@@ -93,6 +95,6 @@ PY
 "$JAVAC" -cp "$ASM_JAR" -d build/manual-tools tools/ReobfMod2.java
 "$JAVA" -cp "build/manual-tools:$ASM_JAR" ReobfMod2 \
     "$CLIENT_MAPPINGS" build/joined.tsrg "$CLIENT_NAMED" \
-    build/destinyui-dev.jar build/libs/destinyui-1.3.0.jar "$FORGE_UNIVERSAL"
-"$JAR" --describe-module --file build/libs/destinyui-1.3.0.jar >/dev/null 2>&1 || true
-ls -lh build/libs/destinyui-1.3.0.jar
+    build/destinyui-dev.jar build/libs/destinyui-$MOD_VERSION.jar "$FORGE_UNIVERSAL"
+"$JAR" --describe-module --file build/libs/destinyui-$MOD_VERSION.jar >/dev/null 2>&1 || true
+ls -lh build/libs/destinyui-$MOD_VERSION.jar

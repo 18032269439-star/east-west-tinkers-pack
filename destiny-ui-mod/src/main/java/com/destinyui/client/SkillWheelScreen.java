@@ -149,7 +149,8 @@ public final class SkillWheelScreen extends Screen {
                     : (i == selected ? skill.color : 0xFFB8C4DE);
             graphics.drawCenteredString(font, skill.label, lx, ly + iconSize / 2 - 6, color);
             if (skill.locked) {
-                graphics.drawCenteredString(font, "锁定", lx, ly - 12, 0xFFB8C4DE);
+                // 锁定文字放标签下方，不压图标
+                graphics.drawCenteredString(font, "锁定", lx, ly + iconSize / 2 + 4, 0xFFB8C4DE);
             }
         }
 
