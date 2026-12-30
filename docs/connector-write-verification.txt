@@ -1,0 +1,4 @@
+Repository write-access verification
+Date: 2026-12-30
+Scope: isolated test branch only.
+This file contains no project source or credentials. It verifies branch creation and a text commit; no change to main.
